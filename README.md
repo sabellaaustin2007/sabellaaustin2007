@@ -1,5 +1,15 @@
-# Hi, I'm  Sabella Austin 👋
+# Hi, I'm Sabella Austin 👋
+
 BTech CSE student specializing in Cyber Security.
 
-- Currently learning: networking, Linux, web security
-- Working toward: CTFs, internships, certifications
+### Currently Learning
+- Networking fundamentals
+- Linux
+- Web security
+- Python
+
+### Working Towards
+- Practising Capture The Flag (CTF) challenges
+- Building cybersecurity projects
+- Earning certifications
+- Securing an internship
